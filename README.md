@@ -1,6 +1,13 @@
 # n8n-nodes-fluidx
 
-Community n8n node for the **fluidX revXR THE EYE** API. Adds a single `fluidX` node that exposes:
+Community n8n node for the **fluidX revXR THE EYE** API.
+
+**Goal:** lightweight access to THE EYE from your n8n workflows. Start a remote session, let the
+person on the other end share their camera, and bring what the session captures (photos, videos
+and more) together with the session summary straight into your automation, without integrating
+the REST API yourself.
+
+The package adds a single `fluidX` node that exposes:
 
 | Resource     | Operations                                  |
 | ------------ | ------------------------------------------- |
