@@ -3,6 +3,12 @@
 All notable changes to this project are documented in this file.
 
 
+## [1.0.2](https://github.com/titelplusplus/n8n-nodes-fluidx/compare/v1.0.1...v1.0.2) (2026-12-17)
+
+### CI
+
+* switch npm publish to trusted publishing (OIDC) ([6432eef](https://github.com/titelplusplus/n8n-nodes-fluidx/commit/6432eef7855ca644f3ff84476477e2b79f3050ba))
+
 ## [1.0.1](https://github.com/titelplusplus/n8n-nodes-fluidx/compare/v1.0.0...v1.0.1) (2026-09-15)
 
 ### Documentation

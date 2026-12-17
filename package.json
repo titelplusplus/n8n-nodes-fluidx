@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-fluidx",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "n8n community node for the fluidX revXR THE EYE API (sessions, inbound calls, SMS, email, media).",
   "keywords": [
     "n8n-community-node-package",
