@@ -3,6 +3,12 @@
 All notable changes to this project are documented in this file.
 
 
+## [1.0.3](https://github.com/titelplusplus/n8n-nodes-fluidx/compare/v1.0.2...v1.0.3) (2026-12-17)
+
+### Documentation
+
+* add goal section to README ([dba23ae](https://github.com/titelplusplus/n8n-nodes-fluidx/commit/dba23ae9daeef680f0db02a74fd5cc836788ac27))
+
 ## [1.0.2](https://github.com/titelplusplus/n8n-nodes-fluidx/compare/v1.0.1...v1.0.2) (2026-12-17)
 
 ### CI
